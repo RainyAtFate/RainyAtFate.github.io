@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Rainy's personal introduction page." />
+    <title>Rainy — Computer Science Student</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span class="brand-mark">R</span>
+          <span>Rainy</span>
+        </a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#interests">Interests</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Computer science student</p>
+          <h1 id="hero-title">Hi, I'm <em>Rainy.</em></h1>
+          <p class="intro">
+            I enjoy gaming, working with computers, and creating software,
+            commands, and fun new ideas.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#about">
+              Get to know me
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a class="button button-secondary" href="#interests">My interests</a>
+          </div>
+        </div>
+
+        <div class="portrait">
+          <div class="portrait-card">
+            <img src="assets/profile.jpg" alt="Rainy's profile picture" />
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p>01 / About</p>
+          <h2 id="about-title">Curious by nature.<br />Hands-on by choice.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            I'm a computer science student who likes understanding how things
+            work and then figuring out how to make them better.
+          </p>
+          <p>
+            Whether I'm building a computer, configuring an operating system,
+            or turning an idea into software, I enjoy learning through creating.
+          </p>
+        </div>
+      </section>
+
+      <section class="interests" id="interests" aria-labelledby="interests-title">
+        <div class="section-heading">
+          <p>02 / Interests</p>
+          <h2 id="interests-title">What I enjoy working on</h2>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <span class="card-number">01</span>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" role="img">
+                <rect x="7" y="9" width="34" height="25" rx="3"></rect>
+                <path d="M16 40h16M24 34v6"></path>
+                <circle cx="24" cy="21.5" r="5"></circle>
+              </svg>
+            </div>
+            <h3>Computer building</h3>
+            <p>Assembling and tuning reliable systems, piece by piece.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-number">02</span>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" role="img">
+                <rect x="10" y="7" width="28" height="34" rx="3"></rect>
+                <path d="M16 14h16M16 20h16M16 26h10M16 34h7"></path>
+              </svg>
+            </div>
+            <h3>Operating systems</h3>
+            <p>Configuring environments and making technology fit the task.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-number">03</span>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" role="img">
+                <path d="M31 9 17 39M19 15l-8 9 8 9M29 15l8 9-8 9"></path>
+              </svg>
+            </div>
+            <h3>Software & ideas</h3>
+            <p>Creating useful software, commands, and new things to explore.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Rainy</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
